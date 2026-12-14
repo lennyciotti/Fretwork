@@ -4,7 +4,7 @@ A play-along guitar course in a single web page: scales, technique drills, chord
 
 ## Open it
 
-- **Online:** turn on GitHub Pages (Settings → Pages → Deploy from branch → `main` / root), then open `https://<your-username>.github.io/fretwork/`.
+- **Online:** turn on GitHub Pages (Settings → Pages → Deploy from branch → `main` / root), then open https://lennyciotti.github.io/Fretwork/.
 - **Offline:** download `index.html` and double-click it. No install, no server.
 
 Everything (sound, lessons, progress) lives in `index.html`. Progress is saved in your browser.
